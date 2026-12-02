@@ -1,0 +1,11 @@
+FROM eclipse/che-remote-plugin-runner-java8:latest
+
+EXPOSE 8080
+
+WORKDIR /usr/src/app
+
+COPY . .
+
+RUN ./mvnw package
+
+CMD ["java", "-jar", "./target/docker-example-1.1.3.jar"]
