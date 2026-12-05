@@ -1,3 +1,3 @@
-https://dashboard.render.com/web/srv-dc8kpauq1p3s738duem0
+https://submission-docker-exercises.onrender.com
 I entered the repository url in render, then selected the "Root Directory" for the project.
 Made sure the "Language" selected is Docker, Then clicked on "Deploy web service"
